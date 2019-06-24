@@ -31,8 +31,8 @@ data () {
 3. create 3 methods to change page
 ```
 loadPage (page) {
-      this.paging.page = page
-      this.initPage() //this method contains the api call
+  this.paging.page = page
+  this.initPage() //this method contains the api call
 },
 loadPreviousPage () {
   this.paging.page = this.paging.page - 1
