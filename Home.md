@@ -1,1 +1,1 @@
-Welcome to the function-frontend wiki!
+- [Breadcrumbs Guide](https://github.com/priagungs/function-frontend/wiki/Breadcrumbs-Guide)
