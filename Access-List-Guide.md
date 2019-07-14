@@ -1,7 +1,38 @@
 This access list api call will always trigger everytime route changes, so you have to register all possible url to database
 
 How to use access list for your pages: 
-1. Register your route url and its privileges for each user type to database (contact Jonathan or Karnando)
+1. Register your route url and its privileges for each user type to database (contact Jonathan or Karnando), example:
+```
+ANNOUNCEMENTS: '/announcements', '/announcements/:id/detail', '/announcements/add', '/announcements/:id/edit'
+
+ admin: {
+  add: true,
+  delete: true,
+  edit: true,
+  read: true
+ }
+
+ mentor: {
+  add: false,
+  delete: false,
+  edit: false,
+  read: true
+ }
+
+ judges: {
+  add: false,
+  delete: false,
+  edit: false,
+  read: true
+ }
+
+ students: {
+  add: false,
+  delete: false,
+  edit: false,
+  read: true
+ }
+```
 2. If you have url meant for adding, add meta `add: true` to the route, example:
 
 ```
