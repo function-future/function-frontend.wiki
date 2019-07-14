@@ -1,4 +1,5 @@
 - [Breadcrumbs Guide](https://github.com/priagungs/function-frontend/wiki/Breadcrumbs-Guide)
 - [Pagination Guide](https://github.com/priagungs/function-frontend/wiki/Pagination-Guide)
+- [How To Setup Authentication](https://github.com/priagungs/function-frontend/wiki/Authentication-Guide)
 - [How To Setup Menu List](https://github.com/priagungs/function-frontend/wiki/Menu-List-Guide)
 - [How To Setup Access List](https://github.com/priagungs/function-frontend/wiki/Access-List-Guide)
