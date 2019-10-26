@@ -1,9 +1,10 @@
 How to use:
-- import main.scss to your vue component
+import main.scss to your vue component
 ```
   @import "@/assets/css/main.scss";
 ```
 
+Available css class:
 
 - `.auto-overflow-container`
 used in wrapper div so the div is scrollable and responsive
