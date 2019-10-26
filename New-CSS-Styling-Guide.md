@@ -37,17 +37,10 @@ available components:
 ```
 ```
 <ListItem>
-  <template #title>
-     Place title here
-  </template>
-  <template #info>
-    Place info here, for example date, author
-  </template>
-  <template #content>
-    place content here
-  </template>
-  <template #actions>
-    place actions here, usually b-dropdown
+  <template #title>**Place title here**</template>
+  <template #info>**Place info here, for example date, author**</template>
+  <template #content>**place content here**</template>
+  <template #actions>**place actions here, usually b-dropdown**
     <b-dropdown aria-role="list" position="is-bottom-left" @click.prevent.stop>
       <button class="button is-text" slot="trigger">
         <b-icon icon="ellipsis-v" size="is-small" class="icon"></b-icon>
