@@ -35,3 +35,33 @@ available components:
 ```
   import ListItem from '@/components/list/ListItem'
 ```
+```
+<ListItem>
+  <template #title>
+     Place title here
+  </template>
+  <template #info>
+    Place info here, for example date, author
+  </template>
+  <template #content>
+    place content here
+  </template>
+  <template #actions>
+    place actions here, usually b-dropdown
+    <b-dropdown aria-role="list" position="is-bottom-left" @click.prevent.stop>
+      <button class="button is-text" slot="trigger">
+        <b-icon icon="ellipsis-v" size="is-small" class="icon"></b-icon>
+      </button>
+      <b-dropdown-item
+                aria-role="listitem"
+                @click="goToEditAnnouncement(announcement.id)"
+                v-if="accessList.edit">
+        <span class="icon-wrapper">
+          <b-icon icon="edit" class="icon" size="is-small"></b-icon>
+          Edit
+        </span>
+      </b-dropdown-item>
+    </b-dropdown>
+  </template>
+</ListItem>
+```
