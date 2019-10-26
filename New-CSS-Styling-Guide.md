@@ -29,3 +29,9 @@ used as wrapper css class for button and text so that it is vertically alligned
   Example Text
 </div>
 ```
+
+available components: 
+- ListItem.vue
+```
+  import ListItem from '@/components/list/ListItem'
+```
