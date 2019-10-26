@@ -11,12 +11,13 @@ make the word ellipsis, must add max-width to the div
 wrapper class css for buttons to add margin
 
 - `.icon`
-used in <b-icon class="icon"></b-icon> to add margin right to the icon
+used in `<b-icon class="icon"></b-icon>` to add margin right to the icon
 
 - `.icon-wrapper`
 used as wrapper css class for button and text so that it is vertically alligned
-
-> `<div class="icon-wrapper">`
-> `<b-icon class="icon"></b-icon>`
-> `Example Text`
-> `</div>`
+```
+<div class="icon-wrapper">
+  <b-icon class="icon"></b-icon>
+  Example Text
+</div>
+```
