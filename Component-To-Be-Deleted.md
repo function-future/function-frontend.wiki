@@ -1,0 +1,13 @@
+Safe to delete : 
+- auth/Login.vue
+- skeletons/HeaderComp.vue
+- UserBar.vue
+
+Soon :
+- BaseButton
+- BaseCard
+- BaseInput
+- BaseSelect
+- BaseTextArea
+- BaseTitle
+- BasePagination
