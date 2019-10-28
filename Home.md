@@ -7,3 +7,4 @@
 - [Markdown Editor Guide](https://github.com/function-future/function-frontend/wiki/Markdown-Editor-Guide)
 - [New CSS Styling Guide](https://github.com/function-future/function-frontend/wiki/New-CSS-Styling-Guide)
 - [Skeleton Loading Guide](https://github.com/function-future/function-frontend/wiki/Skeleton-Loading-Guide)
+- [Pagination Guide](https://github.com/function-future/function-frontend/wiki/Pagination-Guide)
