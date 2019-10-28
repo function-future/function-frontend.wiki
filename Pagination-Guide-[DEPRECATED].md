@@ -4,18 +4,7 @@ This component auto renders total page based on the data provided by api respons
 
 Steps:
 
-1. import BasePagination component on your page
-
-```
-import BasePagination from '@/components/BasePagination'
-```
-```
-components: {
-    BasePagination
-}
-```
-
-2. add paging data, this data will be used in the api url
+1. add paging data, this data will be used in the api url
 ```
 data () {
     return {
@@ -28,27 +17,25 @@ data () {
   }
 ```
 
-3. create 3 methods to change page
+2. use this method change page
 ```
 loadPage (page) {
   this.paging.page = page
   this.initPage() //this method contains the api call
-},
-loadPreviousPage () {
-  this.paging.page = this.paging.page - 1
-  this.initPage()
-},
-loadNextPage () {
-  this.paging.page = this.paging.page + 1
-  this.initPage()
 }
 ```
 
-4. Initialize the component in the .vue
+3. Initialize the b-pagination component in the .vue
 ```
-<BasePagination :paging="paging"
-                @loadPage="loadPage"
-                @previousPage="loadPreviousPage"
-                @nextPage="loadNextPage">
-</BasePagination>
+<div class="announcement__pagination-wrapper" v-if="!isLoading">
+  <b-pagination
+    :total="paging.totalRecords"
+    :current.sync="paging.currentPage"
+    :per-page="paging.size"
+    @change="loadPage"
+    range-before="1"
+    range-after="2"
+    order="is-centered">
+  </b-pagination>
+</div>
 ```
