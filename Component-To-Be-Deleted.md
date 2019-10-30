@@ -12,4 +12,4 @@ Soon :
 - BaseTextArea
 - BaseTitle
 - BasePagination
-- UserListCard
+- UserCard
