@@ -1,6 +1,6 @@
 Safe to delete : 
 - auth/Login.vue **[deleted]**
-- skeletons/HeaderComp.vue
+- skeletons/HeaderComp.vue **[deleted]**
 - UserBar.vue **[deleted]**
 - ModalChangeProfilePicturePreview.vue **[deleted]**
 
