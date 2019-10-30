@@ -1,7 +1,7 @@
 Safe to delete : 
-- auth/Login.vue
+- auth/Login.vue [deleted]
 - skeletons/HeaderComp.vue
-- UserBar.vue
+- UserBar.vue [deleted]
 - ModalChangeProfilePicturePreview.vue
 
 Soon :
@@ -10,6 +10,6 @@ Soon :
 - BaseInput
 - BaseSelect
 - BaseTextArea
-- BaseTitle
+- BaseTitle [deleted]
 - BasePagination
 - UserCard
