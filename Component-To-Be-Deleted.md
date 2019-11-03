@@ -3,6 +3,13 @@ Safe to delete :
 - skeletons/HeaderComp.vue **[deleted]**
 - UserBar.vue **[deleted]**
 - ModalChangeProfilePicturePreview.vue **[deleted]**
+- Courses.vue
+- MasterCourses.vue
+- CourseForm.vue
+- MasterCourseForm.vue
+- CourseDetail.vue
+- MasterCourseDetail.vue
+- Feeds.vue
 
 Soon :
 - BaseButton
